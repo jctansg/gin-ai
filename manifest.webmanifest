@@ -1,0 +1,13 @@
+{
+  "name": "Gin AI — Gin Rummy against an AI",
+  "short_name": "Gin AI",
+  "description": "Ten-card Gin Rummy against a built-in AI: draw, discard, knock at ten deadwood or less, lay off and undercut. First to 100 wins.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eddf",
+  "theme_color": "#f5eddf",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

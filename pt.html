@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gin AI — jogue Gin Rummy contra uma IA</title>
+<meta name="description" content="Jogue Gin Rummy contra uma IA integrada ou seu próprio modelo: compre, descarte, bata com dez pontos mortos ou menos, faça lay-off e undercut. Dez cartas, primeiro a 100.">
+<meta name="keywords" content="gin ai, gin rummy, play gin rummy, card game, AI opponent, knock, deadwood, undercut">
+<meta name="author" content="AIKit">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f5eddf">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://jctansg.github.io/gin-ai/">
+  <link rel="alternate" hreflang="en_US" href="https://jctansg.github.io/gin-ai/index.html">
+  <link rel="alternate" hreflang="zh_CN" href="https://jctansg.github.io/gin-ai/zh.html">
+  <link rel="alternate" hreflang="hi_IN" href="https://jctansg.github.io/gin-ai/hi.html">
+  <link rel="alternate" hreflang="es_ES" href="https://jctansg.github.io/gin-ai/es.html">
+  <link rel="alternate" hreflang="fr_FR" href="https://jctansg.github.io/gin-ai/fr.html">
+  <link rel="alternate" hreflang="id_ID" href="https://jctansg.github.io/gin-ai/id.html">
+  <link rel="alternate" hreflang="pt_BR" href="https://jctansg.github.io/gin-ai/pt.html">
+  <link rel="alternate" hreflang="ru_RU" href="https://jctansg.github.io/gin-ai/ru.html">
+  <link rel="alternate" hreflang="ar_SA" href="https://jctansg.github.io/gin-ai/ar.html">
+  <link rel="alternate" hreflang="ja_JP" href="https://jctansg.github.io/gin-ai/ja.html">
+  <link rel="alternate" hreflang="ko_KR" href="https://jctansg.github.io/gin-ai/ko.html">
+  <link rel="alternate" hreflang="vi_VN" href="https://jctansg.github.io/gin-ai/vn.html">
+  <link rel="alternate" hreflang="x-default" href="https://jctansg.github.io/gin-ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jctansg.github.io/gin-ai/">
+<meta property="og:title" content="Gin AI — jogue Gin Rummy contra uma IA">
+<meta property="og:description" content="Jogue Gin Rummy contra uma IA integrada ou seu próprio modelo: compre, descarte, bata com dez pontos mortos ou menos, faça lay-off e undercut. Dez cartas, primeiro a 100.">
+<meta property="og:site_name" content="AIKit">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:image" content="https://jctansg.github.io/gin-ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Gin AI — ten-card Gin Rummy against an AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gin AI — jogue Gin Rummy contra uma IA">
+<meta name="twitter:description" content="Jogue Gin Rummy contra uma IA integrada ou seu próprio modelo: compre, descarte, bata com dez pontos mortos ou menos, faça lay-off e undercut. Dez cartas, primeiro a 100.">
+<meta name="twitter:image" content="https://jctansg.github.io/gin-ai/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://jctansg.github.io/gin-ai/",
+  "inLanguage": "pt",
+  "name": "Gin AI",
+  "alternateName": "Gin Rummy AI",
+  "description": "Gin Rummy de dez cartas no navegador contra uma IA integrada ou qualquer modelo compatível com OpenAI, com batida, lay-off, undercut e placar até 100.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Ten-card Gin Rummy against a built-in AI — no key or network needed",
+    "Optional OpenAI-compatible model opponent, checked before every move",
+    "Knock at ten deadwood or less, with lay-off and undercut",
+    "Automatic melding, deadwood count and gin bonus",
+    "Match scoring to 100 with an alternating starter",
+    "Twelve languages with a per-language page and selector"
+  ]
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='11'%20fill='%238a4a22'/%3E%3Crect%20x='10'%20y='6'%20width='20'%20height='28'%20rx='3'%20fill='%23f6ead0'/%3E%3Ctext%20x='20'%20y='27'%20font-family='Georgia,serif'%20font-size='16'%20font-weight='600'%20fill='%238a4a22'%20text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="bar">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+          <rect x="5" y="2.6" width="14" height="18.8" rx="2.4"/>
+          <path d="M9.5 8.5h4.2a2 2 0 0 1 0 3H9.5V8.5Zm0 0v7m3 0h1.4a2 2 0 0 0 0-4H9.5" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brandText">
+        <b>Gin AI</b>
+        <small data-i18n="brand.sub">you vs AI · ten-card gin · first to 100</small>
+      </span>
+    </div>
+    <div class="barRight">
+      <button class="statusPill" id="statusPill" type="button" data-i18n-attr="title:settings.aria" hidden>
+        <i></i><span id="statusText">Built-in AI</span>
+      </button>
+      <button class="btn primary connectBtn" id="connectBtn" type="button" data-i18n-attr="aria-label:connect.btn;title:connect.title">
+        <svg class="connectIco" viewBox="5 1 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+        <span class="connectTxt" data-i18n="connect.btn">Connect your AI</span><span class="connectShort" data-i18n="connect.short">AI</span>
+      </button>
+      <button class="iconBtn" id="settingsBtn" type="button" data-i18n-attr="aria-label:settings.aria;title:settings.aria" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7M16 7h4M4 17h3M12 17h8"/><circle cx="13.5" cy="7" r="2.2"/><circle cx="9.5" cy="17" r="2.2"/></svg>
+      </button>
+      <div class="langSelect" id="langSelect">
+        <button class="langBtn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false" data-i18n-attr="aria-label:nav.lang;title:nav.lang">
+          <span class="langFull" id="langFull">Português</span><span class="langCode" id="langCode">PT</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="langMenu" id="langMenu" role="listbox" hidden>
+          <li role="option" data-value="index.html" data-full="English" data-code="EN" aria-selected="false">English</li>
+          <li role="option" data-value="zh.html" data-full="中文" data-code="ZH" aria-selected="false">中文</li>
+          <li role="option" data-value="hi.html" data-full="हिन्दी" data-code="HI" aria-selected="false">हिन्दी</li>
+          <li role="option" data-value="es.html" data-full="Español" data-code="ES" aria-selected="false">Español</li>
+          <li role="option" data-value="fr.html" data-full="Français" data-code="FR" aria-selected="false">Français</li>
+          <li role="option" data-value="id.html" data-full="Bahasa Indonesia" data-code="ID" aria-selected="false">Bahasa Indonesia</li>
+          <li role="option" data-value="pt.html" data-full="Português" data-code="PT" aria-selected="true">Português</li>
+          <li role="option" data-value="ru.html" data-full="Русский" data-code="RU" aria-selected="false">Русский</li>
+          <li role="option" data-value="ar.html" data-full="العربية" data-code="AR" aria-selected="false">العربية</li>
+          <li role="option" data-value="ja.html" data-full="日本語" data-code="JA" aria-selected="false">日本語</li>
+          <li role="option" data-value="ko.html" data-full="한국어" data-code="KO" aria-selected="false">한국어</li>
+          <li role="option" data-value="vn.html" data-full="Tiếng Việt" data-code="VN" aria-selected="false">Tiếng Việt</li>
+        </ul>
+      </div>
+      <button class="shareBtn" id="shareBtn" type="button" data-i18n-attr="aria-label:nav.share;title:nav.share">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="shareTxt" data-i18n="nav.share">Share</span>
+      </button>
+      <button class="btn" id="newBtn" type="button">
+        <span class="newFull" data-i18n="nav.new">New game</span><span class="newShort" data-i18n="nav.newShort">New</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hud" data-i18n-attr="aria-label:hud.aria">
+    <div class="score you">
+      <div class="scoreTop"><span class="who" data-i18n="hud.you">You</span><b id="youScore">0</b></div>
+      <small data-i18n="hud.matchPts">match points</small>
+    </div>
+    <div class="roundBox">
+      <span class="roundNo" id="roundNo">Round 1 · first to 100</span>
+      <span class="roundBar"><i id="matchFill"></i></span>
+    </div>
+    <div class="score ai">
+      <div class="scoreTop"><span class="who" data-i18n="hud.ai">AI</span><b id="aiScore">0</b></div>
+      <small data-i18n="hud.matchPts">match points</small>
+    </div>
+  </section>
+
+  <section class="table" data-i18n-attr="aria-label:table.aria">
+    <div class="aiRow">
+      <span class="seat" data-i18n="seat.ai">AI</span>
+      <div class="aiHand" id="aiHand" data-i18n-attr="aria-label:table.aiHand"></div>
+      <span class="aiCount" id="aiCount">10 cards</span>
+    </div>
+
+    <div class="middle">
+      <button class="pile" id="stockBtn" type="button" data-i18n-attr="aria-label:pile.draw">
+        <span class="slot stockStack" id="stockSlot">
+          <span class="back"></span><span class="back"></span><span class="back"></span>
+        </span>
+        <span class="pileLabel"><span data-i18n="pile.stock">Stock</span> · <b id="stockCount">30</b></span>
+      </button>
+      <button class="pile" id="discardBtn" type="button" data-i18n-attr="aria-label:pile.take">
+        <span class="slot" id="discardSlot"></span>
+        <span class="pileLabel" id="discardLabel">Discard</span>
+      </button>
+    </div>
+
+    <p class="turnLine" id="turnLine" aria-live="polite">Your turn — draw from the stock or take the discard.</p>
+    <p class="aiNote" id="aiNote" hidden><b data-i18n="thought.label">Model read</b><span id="aiNoteText"></span></p>
+
+    <div class="handWrap">
+      <div class="hand" id="hand"></div>
+      <div class="handMeta">
+        <span id="handCount">10 cards</span>
+        <span id="dwPreview">Deadwood —</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" id="discardAction" type="button" disabled data-i18n="btn.discard">Discard</button>
+      <button class="btn knock" id="knockAction" type="button" disabled>Knock</button>
+      <span class="actionHint" id="actionHint" data-i18n="hint.drawFirst">Draw a card first.</span>
+    </div>
+  </section>
+
+  <section class="logPanel">
+    <div class="panelHead">
+      <h2 data-i18n="log.title">Table talk</h2>
+      <span data-i18n="log.thisRound">this round</span>
+    </div>
+    <ol class="log" id="log">
+      <li class="logEmpty" data-i18n="log.empty">The deal has not started.</li>
+    </ol>
+  </section>
+
+  <section class="rules">
+    <h2 data-i18n="rules.title">How to play</h2>
+    <div class="ruleGrid">
+      <p data-i18n-html="rule1"><b>Draw, then discard.</b> Each player has ten cards.</p>
+      <p data-i18n-html="rule2"><b>Knock at ten or less.</b> Deadwood is what is left outside melds.</p>
+      <p data-i18n-html="rule3"><b>Lay off and undercut.</b> Gin pays 25 plus their deadwood; first to 100 wins.</p>
+    </div>
+    <p class="fine" data-i18n="rules.fine">Scoring: a knock scores the difference in deadwood.</p>
+  </section>
+
+</main>
+
+<footer class="footBar">
+  <span data-i18n-html="foot.desc"><b>Gin AI</b> — ten-card gin with knock, lay-off and undercut.</span>
+  <div class="footIcons">
+    <button class="footIcon" id="footShare" type="button" data-i18n-attr="aria-label:foot.share;title:foot.share">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+    </button>
+    <button class="footIcon" type="button" data-contact-open data-i18n-attr="aria-label:foot.contact;title:foot.contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+    </button>
+    <a class="footIcon" href="https://github.com/jctansg/gin-ai" target="_blank" rel="noopener" data-i18n-attr="aria-label:foot.gh;title:foot.gh">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- ============================ START ============================ -->
+<div class="overlay" id="startScreen">
+  <div class="overlayCard" role="dialog" aria-modal="true" aria-labelledby="startTitle">
+    <p class="kicker" data-i18n="start.kicker">Gin AI · first to 100</p>
+    <h1 id="startTitle" data-i18n-html="start.title">Ten cards.<br><em>One clean knock.</em></h1>
+    <ol class="startRules">
+      <li><b>1</b><span data-i18n-html="start.rule1"><strong>Draw one, discard one.</strong> Take the stock or the top discard.</span></li>
+      <li><b>2</b><span data-i18n-html="start.rule2"><strong>Knock at 10 deadwood or less.</strong> Gin means no deadwood at all.</span></li>
+      <li><b>3</b><span data-i18n-html="start.rule3"><strong>Watch the lay-off.</strong> If it ends lower, it undercuts you.</span></li>
+    </ol>
+    <div class="startActions">
+      <button class="btn primary" id="startBtn" type="button" data-i18n="start.btn">Start game</button>
+    </div>
+    <p class="startNote" data-i18n="start.note">The starter alternates each round. The AI plays the same cards you do.</p>
+  </div>
+</div>
+
+<!-- ============================ RESULT ============================ -->
+<div class="overlay" id="resultScreen" hidden>
+  <div class="overlayCard" role="dialog" aria-modal="true" aria-labelledby="resTitle">
+    <p class="kicker" id="resKicker">Round 1 · knock</p>
+    <h2 id="resTitle">You knocked</h2>
+    <p class="resBody" id="resBody"></p>
+    <div class="resHands" id="resHands"></div>
+    <div class="resScore" id="resScore"></div>
+    <div class="resActions">
+      <button class="btn primary" id="nextBtn" type="button" data-i18n="res.next">Next round</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ AI SETTINGS ============================ -->
+<div class="sheet" id="settingsSheet" hidden>
+  <div class="sheetBackdrop" data-close-settings></div>
+  <form class="sheetPanel" id="settingsForm" novalidate role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="sheetHead">
+      <div>
+        <h2 id="settingsTitle" data-i18n="settings.title">AI settings</h2>
+        <p data-i18n="settings.sub">Any OpenAI-compatible chat completions API.</p>
+      </div>
+      <button class="closeBtn" type="button" data-close-settings data-i18n-attr="aria-label:contact.close;title:contact.close">✕</button>
+    </div>
+    <div class="field">
+      <label for="cfgUrl"><span data-i18n="field.url">Base URL</span> <span>https://…</span></label>
+      <input class="input" id="cfgUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://api.openai.com/v1">
+      <p class="hintLine"><span data-i18n="field.urlHint">Resolved endpoint:</span> <code id="cfgResolved">—</code></p>
+    </div>
+    <div class="field">
+      <label for="cfgKey"><span data-i18n="field.key">API key</span> <span data-i18n="field.keyNote">stored in this browser</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…">
+        <button class="btn" id="toggleKey" type="button" data-i18n="btn.show">Show</button>
+      </div>
+      <p class="hintLine" data-i18n="field.keyHint">Leave blank for local servers that need no auth.</p>
+    </div>
+    <div class="field">
+      <label for="cfgModel"><span data-i18n="field.model">Model</span> <span data-i18n="field.modelNote">exact id</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgModel" type="text" spellcheck="false" placeholder="gpt-4o-mini">
+        <button class="btn" id="fetchModels" type="button" data-i18n="btn.list">List</button>
+      </div>
+      <div class="modelChips" id="modelChips" hidden></div>
+    </div>
+    <div class="field">
+      <label for="cfgTemp"><span data-i18n="field.temp">Temperature</span> <span data-i18n="field.tempHint">how boldly it plays</span></label>
+      <div class="sliderRow">
+        <input id="cfgTemp" type="range" min="0" max="1.2" step="0.05" value="0.3">
+        <span class="sliderVal" id="cfgTempVal">0.30</span>
+      </div>
+    </div>
+    <div class="sheetFoot">
+      <button class="btn" id="testConn" type="button" data-i18n="btn.test">Test connection</button>
+      <button class="btn primary" type="submit" data-i18n="btn.save">Save settings</button>
+      <div class="testResult" id="testResult"></div>
+    </div>
+    <p class="privacy" data-i18n-html="settings.privacy"><b>Privacy:</b> this page has no backend.</p>
+  </form>
+</div>
+
+<!-- ============================ CONTACT ============================ -->
+<div class="sheet" id="contactSheet" hidden>
+  <div class="sheetBackdrop" data-close-contact></div>
+  <form class="sheetPanel contactPanel" id="contactForm" novalidate>
+    <div class="sheetHead">
+      <div><h2 data-i18n="contact.title">Contact</h2></div>
+      <button class="closeBtn" type="button" data-close-contact data-i18n-attr="aria-label:contact.close;title:contact.close">✕</button>
+    </div>
+    <label class="cField"><span data-i18n="contact.name">Name</span><input class="input" id="cfName" type="text" autocomplete="name" required></label>
+    <label class="cField"><span data-i18n="contact.email">Email</span><input class="input" id="cfEmail" type="email" autocomplete="email" required></label>
+    <label class="cField"><span data-i18n="contact.message">Message</span><textarea class="input" id="cfMessage" rows="5" required></textarea></label>
+    <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+    <button class="btn primary cSend" id="cfSend" type="submit"><span data-i18n="contact.send">Send</span></button>
+    <p class="cStatus" id="contactStatus" role="status" hidden></p>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="app.js"></script>
+
+<script>
+  /* Offline app shell; ignore registration failures (e.g. file:// preview). */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>
