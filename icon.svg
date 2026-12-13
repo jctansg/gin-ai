@@ -1,3 +1,11 @@
+<!--
+  Gin AI logo rationale: a rounded brown tile reads as an app icon and echoes
+  the warm card-back/table colour used on the page. The cream inset is a single
+  playing card seen face-on, so the mark says "card game" without words. The
+  serif "G" stands for Gin and matches the page's Georgia headings; no rank or
+  suit is shown, keeping the icon language-agnostic and unbiased toward a card.
+  Simple shapes plus one glyph stay legible at favicon and manifest sizes.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
   <rect width="40" height="40" rx="11" fill="#8a4a22"/>
   <rect x="10" y="6" width="20" height="28" rx="3" fill="#f6ead0"/>

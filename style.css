@@ -61,13 +61,11 @@ ol{list-style:none;padding:0}
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .brand{display:flex;align-items:center;gap:11px;min-width:0}
-.seal{
-  width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;color:#f8ecd8;
-  background:linear-gradient(155deg,#a1592c,#6f3617 70%);
-  border:1px solid #5d2c12;
-  box-shadow:0 8px 18px -12px rgba(90,44,16,.9),inset 0 1px 0 rgba(255,220,190,.3);
-}
-.seal svg{width:21px;height:21px;display:block}
+/* The header mark is the same artwork as icon.svg / the favicon: a brown tile
+   with a cream card and a serif G. No extra wrapper styling, so tab, launcher
+   and header all show the identical logo. */
+.seal{width:38px;height:38px;flex:none;display:grid;place-items:center}
+.seal svg{width:100%;height:100%;display:block}
 .brandText{display:flex;flex-direction:column;min-width:0}
 .brandText b{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.1}
 .brandText small{

@@ -75,6 +75,17 @@ has comments explaining why it works, not just what it does. The test hook
 
 ---
 
+## Logo
+
+`icon.svg` is a rounded brown tile with a cream playing card and a serif **G**.
+The tile shape works as a maskable app icon and picks up the card-back/table
+brown used across the page; the inset card says "card game" without relying on
+language. The **G** stands for Gin and uses the same Georgia serif as the page
+headings. No rank or suit is drawn, so the mark does not favour a particular
+card. The same artwork is inlined in the header, embedded as the data-URI
+favicon in every HTML page and linked as the manifest icon, so the mark is
+consistent in the page, the tab, the launcher and the install prompt.
+
 ## Run locally
 
 Any static server works:

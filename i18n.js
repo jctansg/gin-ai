@@ -104,7 +104,7 @@ const STR = {
     'nav.lang': 'Language',
     'nav.share': 'Share',
     'nav.copied': 'Link copied to clipboard',
-    'brand.sub': 'you vs AI · ten-card gin · first to 100',
+    'brand.sub': 'Play Gin Rummy against AI',
     'status.builtin': 'Built-in AI',
     'connect.btn': 'Connect your AI',
     'connect.short': 'AI',
@@ -280,7 +280,7 @@ const STR = {
 
   es: {
     'nav.new': 'Nueva partida', 'nav.newShort': 'Nueva', 'nav.lang': 'Idioma', 'nav.share': 'Compartir',
-    'nav.copied': 'Enlace copiado', 'brand.sub': 'tú vs IA · gin de diez cartas · primero a 100',
+    'nav.copied': 'Enlace copiado', 'brand.sub': 'Juega al Gin Rummy contra IA',
     'status.builtin': 'IA integrada', 'connect.btn': 'Conecta tu IA', 'connect.short': 'IA',
     'connect.title': 'Conecta un endpoint de IA para jugar contra un modelo', 'settings.aria': 'Ajustes de IA',
     'hud.aria': 'Marcador', 'hud.you': 'Tú', 'hud.ai': 'IA', 'hud.matchPts': 'puntos de partida',
@@ -365,7 +365,7 @@ const STR = {
 
   fr: {
     'nav.new': 'Nouvelle partie', 'nav.newShort': 'Nouvelle', 'nav.lang': 'Langue', 'nav.share': 'Partager',
-    'nav.copied': 'Lien copié', 'brand.sub': 'vous contre l’IA · gin à dix cartes · premier à 100',
+    'nav.copied': 'Lien copié', 'brand.sub': 'Jouez au Gin Rummy contre une IA',
     'status.builtin': 'IA intégrée', 'connect.btn': 'Connectez votre IA', 'connect.short': 'IA',
     'connect.title': 'Connectez une API IA pour jouer contre un modèle', 'settings.aria': 'Réglages IA',
     'hud.aria': 'Score', 'hud.you': 'Vous', 'hud.ai': 'IA', 'hud.matchPts': 'points de match',
@@ -454,7 +454,7 @@ const STR = {
 
   id: {
     'nav.new': 'Permainan baru', 'nav.newShort': 'Baru', 'nav.lang': 'Bahasa', 'nav.share': 'Bagikan',
-    'nav.copied': 'Tautan disalin', 'brand.sub': 'Anda vs AI · gin sepuluh kartu · pertama ke 100',
+    'nav.copied': 'Tautan disalin', 'brand.sub': 'Mainkan Gin Rummy melawan AI',
     'status.builtin': 'AI bawaan', 'connect.btn': 'Hubungkan AI Anda', 'connect.short': 'AI',
     'connect.title': 'Hubungkan endpoint AI untuk bermain melawan model', 'settings.aria': 'Pengaturan AI',
     'hud.aria': 'Skor', 'hud.you': 'Anda', 'hud.ai': 'AI', 'hud.matchPts': 'poin pertandingan',
@@ -541,7 +541,7 @@ const STR = {
 
   pt: {
     'nav.new': 'Novo jogo', 'nav.newShort': 'Novo', 'nav.lang': 'Idioma', 'nav.share': 'Compartilhar',
-    'nav.copied': 'Link copiado', 'brand.sub': 'você vs IA · gin de dez cartas · primeiro a 100',
+    'nav.copied': 'Link copiado', 'brand.sub': 'Jogue Gin Rummy contra IA',
     'status.builtin': 'IA integrada', 'connect.btn': 'Conecte sua IA', 'connect.short': 'IA',
     'connect.title': 'Conecte um endpoint de IA para jogar contra um modelo', 'settings.aria': 'Ajustes de IA',
     'hud.aria': 'Placar', 'hud.you': 'Você', 'hud.ai': 'IA', 'hud.matchPts': 'pontos do jogo',
@@ -628,7 +628,7 @@ const STR = {
 
   ru: {
     'nav.new': 'Новая игра', 'nav.newShort': 'Новая', 'nav.lang': 'Язык', 'nav.share': 'Поделиться',
-    'nav.copied': 'Ссылка скопирована', 'brand.sub': 'вы против ИИ · джин на десять карт · первый до 100',
+    'nav.copied': 'Ссылка скопирована', 'brand.sub': 'Играйте в джин-рамми против ИИ',
     'status.builtin': 'Встроенный ИИ', 'connect.btn': 'Подключить ИИ', 'connect.short': 'ИИ',
     'connect.title': 'Подключите endpoint ИИ, чтобы играть против модели', 'settings.aria': 'Настройки ИИ',
     'hud.aria': 'Счёт', 'hud.you': 'Вы', 'hud.ai': 'ИИ', 'hud.matchPts': 'очки матча',
@@ -714,7 +714,7 @@ const STR = {
 
   ar: {
     'nav.new': 'لعبة جديدة', 'nav.newShort': 'جديدة', 'nav.lang': 'اللغة', 'nav.share': 'مشاركة',
-    'nav.copied': 'تم نسخ الرابط', 'brand.sub': 'أنت ضد الذكاء · جين بعشر بطاقات · أول إلى 100',
+    'nav.copied': 'تم نسخ الرابط', 'brand.sub': 'العب جين رامي ضد الذكاء الاصطناعي',
     'status.builtin': 'ذكاء مدمج', 'connect.btn': 'اربط ذكاءك', 'connect.short': 'ذكاء',
     'connect.title': 'اربط نقطة ذكاء للعب ضد نموذج', 'settings.aria': 'إعدادات الذكاء',
     'hud.aria': 'النتيجة', 'hud.you': 'أنت', 'hud.ai': 'الذكاء', 'hud.matchPts': 'نقاط المباراة',
@@ -799,7 +799,7 @@ const STR = {
   },
   zh: {
     'nav.new': '新对局', 'nav.newShort': '新对局', 'nav.lang': '语言', 'nav.share': '分享',
-    'nav.copied': '链接已复制到剪贴板', 'brand.sub': '你 对 AI · 十张牌金拉米 · 先到 100 分',
+    'nav.copied': '链接已复制到剪贴板', 'brand.sub': '与 AI 对战金拉米',
     'status.builtin': '内置 AI', 'connect.btn': '接入你的 AI', 'connect.short': 'AI',
     'connect.title': '接入 AI 接口，与模型对战', 'settings.aria': 'AI 设置',
     'hud.aria': '比赛比分', 'hud.you': '你', 'hud.ai': 'AI', 'hud.matchPts': '比赛积分',
@@ -877,7 +877,7 @@ const STR = {
 
   hi: {
     'nav.new': 'नया खेल', 'nav.newShort': 'नया', 'nav.lang': 'भाषा', 'nav.share': 'साझा करें',
-    'nav.copied': 'लिंक क्लिपबोर्ड पर कॉपी हुआ', 'brand.sub': 'आप बनाम AI · दस-कार्ड जिन · पहला 100',
+    'nav.copied': 'लिंक क्लिपबोर्ड पर कॉपी हुआ', 'brand.sub': 'AI के विरुद्ध जिन रमी खेलें',
     'status.builtin': 'बिल्ट-इन AI', 'connect.btn': 'अपना AI जोड़ें', 'connect.short': 'AI',
     'connect.title': 'मॉडल के विरुद्ध खेलने के लिए AI एंडपॉइंट जोड़ें', 'settings.aria': 'AI सेटिंग्स',
     'hud.aria': 'मैच स्कोर', 'hud.you': 'आप', 'hud.ai': 'AI', 'hud.matchPts': 'मैच पॉइंट',
@@ -955,7 +955,7 @@ const STR = {
 
   ja: {
     'nav.new': '新しいゲーム', 'nav.newShort': '新規', 'nav.lang': '言語', 'nav.share': '共有',
-    'nav.copied': 'リンクをコピーしました', 'brand.sub': 'あなた vs AI · 10枚ジン · 100点先取',
+    'nav.copied': 'リンクをコピーしました', 'brand.sub': 'AI とジンラミーで対局',
     'status.builtin': '内蔵AI', 'connect.btn': 'AIを接続', 'connect.short': 'AI',
     'connect.title': 'AIエンドポイントを接続してモデルと対戦', 'settings.aria': 'AI設定',
     'hud.aria': 'マッチスコア', 'hud.you': 'あなた', 'hud.ai': 'AI', 'hud.matchPts': 'マッチポイント',
@@ -1033,7 +1033,7 @@ const STR = {
 
   ko: {
     'nav.new': '새 게임', 'nav.newShort': '새로', 'nav.lang': '언어', 'nav.share': '공유',
-    'nav.copied': '링크가 클립보드에 복사됨', 'brand.sub': '나 대 AI · 열 장 진 · 100점 먼저',
+    'nav.copied': '링크가 클립보드에 복사됨', 'brand.sub': 'AI와 진 루미 대국하기',
     'status.builtin': '내장 AI', 'connect.btn': 'AI 연결', 'connect.short': 'AI',
     'connect.title': 'AI 엔드포인트를 연결해 모델과 대결하세요', 'settings.aria': 'AI 설정',
     'hud.aria': '매치 점수', 'hud.you': '나', 'hud.ai': 'AI', 'hud.matchPts': '매치 포인트',
@@ -1111,7 +1111,7 @@ const STR = {
 
   vn: {
     'nav.new': 'Ván mới', 'nav.newShort': 'Mới', 'nav.lang': 'Ngôn ngữ', 'nav.share': 'Chia sẻ',
-    'nav.copied': 'Đã sao chép liên kết', 'brand.sub': 'bạn đấu AI · gin mười lá · tới 100 trước',
+    'nav.copied': 'Đã sao chép liên kết', 'brand.sub': 'Chơi Gin Rummy đối đầu AI',
     'status.builtin': 'AI tích hợp', 'connect.btn': 'Kết nối AI của bạn', 'connect.short': 'AI',
     'connect.title': 'Kết nối điểm cuối AI để đấu với mô hình', 'settings.aria': 'Cài đặt AI',
     'hud.aria': 'Điểm trận', 'hud.you': 'Bạn', 'hud.ai': 'AI', 'hud.matchPts': 'điểm trận',
