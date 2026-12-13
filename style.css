@@ -51,7 +51,7 @@ ol{list-style:none;padding:0}
 
 /* ---------- top bar ---------- */
 .topbar{
-  position:sticky;top:0;z-index:40;
+  position:sticky;top:0;z-index:95;
   background:color-mix(in srgb,var(--bg) 84%,transparent);
   backdrop-filter:blur(14px) saturate(1.1);
   border-bottom:1px solid var(--line);
